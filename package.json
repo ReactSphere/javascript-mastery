@@ -1,0 +1,10 @@
+{
+  "name": "javascript-mastery",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "examples:arrays": "node examples/arrays.js",
+    "examples:functions": "node examples/functions.js",
+    "examples:async": "node examples/async.js"
+  }
+}
