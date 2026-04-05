@@ -1,17 +1,37 @@
 # JavaScript Mastery
 
-A structured, topic-first set of notes and runnable examples to master JavaScript from fundamentals to async patterns.
+Learn JavaScript by topic with concise notes and runnable examples.
 
-## How To Use
+![Stars](https://img.shields.io/github/stars/ReactSphere/javascript-mastery?style=flat)
+![Issues](https://img.shields.io/github/issues/ReactSphere/javascript-mastery?style=flat)
+![PRs](https://img.shields.io/github/issues-pr/ReactSphere/javascript-mastery?style=flat)
+![License](https://img.shields.io/github/license/ReactSphere/javascript-mastery?style=flat)
+![Node](https://img.shields.io/badge/node-%3E%3D18-339933?style=flat)
 
-1. Read the notes in `docs/` in order (or jump to any topic).
-2. Run examples in `examples/` with Node.js.
+## Contents
 
-## Prerequisites
+- [Getting Started](#getting-started)
+- [Learning Path](#learning-path)
+- [Run The Examples](#run-the-examples)
+- [Contributing](#contributing)
+- [License](#license)
+
+## Getting Started
+
+Prerequisites:
 
 - Node.js 18+ (recommended)
 
-## Contents
+Clone:
+
+```bash
+git clone https://github.com/ReactSphere/javascript-mastery.git
+cd javascript-mastery
+```
+
+## Learning Path
+
+Start at `docs/00-index.md` (full topic checklist), then follow this order:
 
 - `docs/01-arrays.md`
 - `docs/02-functions.md`
@@ -23,6 +43,23 @@ A structured, topic-first set of notes and runnable examples to master JavaScrip
 - `docs/08-advanced-functions.md`
 - `docs/09-async-javascript.md`
 
+## Run The Examples
+
+Examples live in `examples/`.
+
+```bash
+npm run examples:arrays
+npm run examples:functions
+npm run examples:async
+```
+
+## Contributing
+
+Contributions are welcome.
+
+- Read: `CONTRIBUTING.md`
+- Open an issue: https://github.com/ReactSphere/javascript-mastery/issues
+
 ## License
 
-MIT (add/adjust if your org uses a different license)
+MIT. See `LICENSE`.

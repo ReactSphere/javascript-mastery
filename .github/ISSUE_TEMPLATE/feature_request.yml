@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest a new topic, example, or practice set
+title: "feat: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: What would you like to add?
+      description: Describe the topic/resource and why it helps learners.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      placeholder: |
+        - [ ] Add docs section ...
+        - [ ] Add runnable example ...
+        - [ ] Add links in README/index
+    validations:
+      required: false

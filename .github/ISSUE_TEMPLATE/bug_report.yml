@@ -1,0 +1,42 @@
+name: Bug report
+description: Report a problem in docs/examples
+title: "bug: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Include expected vs actual behavior.
+      placeholder: "I expected ..., but ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Run ...
+        3. See ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: Node version, OS, browser (if relevant).
+      placeholder: |
+        Node: 22.x
+        OS: Windows 11
+        Browser: Chrome 123
+    validations:
+      required: false
